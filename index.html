@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>CSV Preflight — Check before importing</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header><b><span>✓</span> CSV Preflight</b><small>Runs on this device</small></header>
+<h1>Check your CSV before import.</h1>
+<p>Find missing values, uneven rows and duplicates. Your original file stays untouched.</p>
+<section id="drop">
+<label for="file" class="primary">Choose CSV</label>
+<input id="file" type="file" accept=".csv,.tsv,.txt,text/csv">
+<span>or drop a file here</span>
+<span class="limit">UTF-8 · 5 MiB max</span>
+</section>
+<div class="bar">
+<label>Separator <select id="delimiter"><option value=",">Comma</option><option value=";">Semicolon</option><option value="tab">Tab</option><option value="|">Pipe</option></select></label>
+<button id="sample">Try sample data</button>
+<button id="clear">Clear</button>
+</div>
+<details id="paste"><summary>Paste text instead</summary>
+<textarea id="text" spellcheck="false" aria-label="CSV text" placeholder="name,quantity"></textarea>
+<button id="run" class="primary">Check text</button></details>
+<p id="error" role="alert"></p>
+<section id="report" hidden>
+<div class="bar"><h2 id="title"></h2><button id="save">Save report ↓</button></div>
+<div class="stats" role="status">
+<div>Data rows<b id="rows"></b></div><div>Columns<b id="columns"></b></div>
+<div>Rows to review<b id="affected"></b></div><div>Findings<b id="count"></b></div>
+</div>
+<div class="bar"><label>Show <select id="filter" aria-label="Filter findings"></select></label><small id="page"></small></div>
+<div class="scroll"><table><thead><tr><th>Line</th><th>Column</th><th>Check</th><th>What to review</th></tr></thead><tbody id="items"></tbody></table></div>
+<p id="empty"></p>
+<div class="bar" id="nav"><button id="prev">← Previous</button><button id="next">Next →</button></div>
+</section>
+<footer>Line numbers include the header. Blank cells and repeated rows can be intentional. Review them before changing your data.</footer>
+</main>
+<script src="audit.js"></script>
+<script src="app.js"></script>
+</html>

@@ -1,0 +1,37 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f6f7fb;color:#192444;font:16px/1.5 system-ui,sans-serif}
+main{width:min(900px,92%);margin:26px auto}
+header,.bar,#drop{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{padding-bottom:16px;border-bottom:1px solid #d6dbea}
+header b{font-size:21px;letter-spacing:-.7px}
+header span{background:#3246bd;color:white;padding:2px 7px;border-radius:8px}
+small,footer,p,.limit{color:#52607b}
+h1{font-size:clamp(30px,5vw,48px);letter-spacing:-.05em;margin:34px 0 8px;line-height:1.1}
+p{margin:0 0 22px}
+h2{font-size:20px;margin:0;overflow-wrap:anywhere}
+#drop{justify-content:center;border:2px dashed #8493df;border-radius:18px;background:#edf0ff;padding:32px 12px}
+#drop.active,#drop:focus-within{outline:3px solid #3246bd}
+.limit{text-align:center;width:100%;font-size:14px}
+#file{position:absolute;opacity:0;width:1px;height:1px}
+button,select,textarea,.primary{font:inherit;font-weight:550;border-radius:10px;border:1px solid #c8cfdf;background:white;padding:9px 13px;color:#23346a;cursor:pointer}
+.primary{background:#3046bc;color:white;border-color:#3046bc}
+button:hover,.primary:hover{box-shadow:0 0 0 2px #9eafff}
+button:disabled{opacity:.45;cursor:default}
+.bar{margin:16px 0}
+#sample{margin-left:auto}
+summary{cursor:pointer;font-weight:600;color:#2944a6}
+textarea{width:100%;height:150px;display:block;margin:12px 0;font:14px monospace;cursor:text}
+#error{color:#ac3019;margin-top:10px}
+#report{border-top:1px solid #c8cfdf}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.stats div{padding:16px;border-radius:14px;background:#fff;color:#4a5572;font-size:14px}
+.stats div:last-child{background:#192444;color:white}
+.stats b{font-size:28px;display:block;font-variant-numeric:tabular-nums}
+.scroll{overflow:auto;border-radius:12px}
+table{border-collapse:collapse;background:white;width:100%;text-align:left;font-size:15px}
+td,th{padding:13px;border-bottom:1px solid #e8eaf2}
+th{background:#e4e9f6}
+td:nth-child(3){color:#883b12;font-weight:600}
+footer{padding:20px 0;font-size:14px}
+[hidden]{display:none!important}
+@media(max-width:600px){.stats{grid-template-columns:repeat(2,1fr)}.bar{gap:8px}td,th{padding:8px 5px;font-size:13px}#sample{margin-left:0}#drop{flex-direction:column}button,select{font-size:14px;padding:9px}header small{font-size:12px}}
