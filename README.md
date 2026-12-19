@@ -4,6 +4,8 @@ Find spreadsheet import problems in your browser. The app reads a local file or 
 
 ## Try it in a minute
 
+**[Open CSV Preflight](https://vamshi0011.github.io/csv-preflight/)** and choose **Try sample data** to start. For offline use, follow the steps below.
+
 [Download the project ZIP](https://github.com/vamshi0011/csv-preflight/archive/refs/heads/main.zip), extract it and open **index.html** in a modern browser. Keep the JavaScript and CSS files beside it. No server, account or installation is required.
 
 Click **Try sample data** or open [orders.csv](examples/orders.csv). The six orders contain four findings.
